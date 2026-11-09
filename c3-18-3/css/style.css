@@ -1,0 +1,37 @@
+@charset "UTF-8";
+/*1.全体の設定*/
+body {
+    max-width: 600px;   /*コンテンツの最大幅を制限*/
+    margin: 50px auto;     /*上下に余白を作り、左右中央に配置*/
+    padding: 0 20px;     /*スマホ表示時にハイsに少し余白を作る*/
+    font-family: sans-serif; /*読みやすいフォントに変更*/
+    line-height: 1.7;      /*行間を広くして読みやすくする*/
+    color:#333          /*文字色を落ち着いたグレーに*/
+}
+/*2.見出しの設定*/
+h1 {
+    font-size: 28px;   /*文字を大きく*/
+    margin-bottom: 30px;  /*下に大きめの余白を作る*/
+    border-bottom: 3px solid #008bbd; /*下線を引いてアクセントに*/
+    padding-bottom: 10px; /*下線と文字の間の余白*/
+}
+/*3.ラベル（項目名）の装飾*/
+p {
+    margin-bottom: 10px; /*下の入力欄との間隔を調整*/
+    font-weight: bold;  /*文字を太文字にして目立たせる*/
+}
+/*4.入力フィールド共通の装飾*/
+input[type="text"],
+select,
+textarea {
+    width: 100%;        /*横幅いっぱいに広げる*/
+    padding: 12px;     /*内側に余白を作ってクリックしやすく*/
+    border: 1px solid #ccc; /*消えた枠線を復活させる*/
+    border-radius: 6px; /*角を丸くして柔らかい印象に*/
+    margin-bottom: 25px; /*次の項目との間に余白を作る*/
+    font-size: 16px;    /*入力する文字の大きさ*/
+}
+/*テキストエリアの高さ指定*/
+textarea {
+    height: 150px;      /*高さを指定して入力しやすくする*/
+}
