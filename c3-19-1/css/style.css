@@ -1,0 +1,17 @@
+@charset "UTF-8";
+
+.container {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.box {
+    background-color: #aef;
+    width: 400px;
+    padding: 2rem;
+    float: center;
+
+}
